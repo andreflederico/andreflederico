@@ -1,6 +1,6 @@
 <!-- Banner ou saudação -->
 <h1 align="center">👋 Olá, eu sou o André Flederico</h1>
-<h3 align="center">🚀 Full-Stack Engineer Sênior | Startups de Tecnologia | Híbrido</h3>
+<h3 align="center">🚀 Full-Stack Engineer | Startups de Tecnologia | Híbrido</h3>
 
 ---
 
@@ -57,7 +57,7 @@ Tenho experiência sólida com **HTML, CSS, JavaScript, PHP e MySQL**, atuando e
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andr3zao)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andreflederico)
-[![Email](https://img.shields.io/badge/Email-8B89CC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@exemplo.com)
+[![Email](https://img.shields.io/badge/Email-8B89CC?style=for-the-badge&logo=gmail&logoColor=white)](mailto:flederico@hotmail.com)
 
 </div>
 
